@@ -1,0 +1,16 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "fair-pricing-sim"
+version = "1.0.0"
+description = "Воспроизводимое исследование fairness-ограниченного ценообразования"
+requires-python = ">=3.12,<3.13"
+dependencies = ["numpy", "pandas", "scipy", "matplotlib"]
+
+[tool.setuptools.packages.find]
+include = ["pricing_sim*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
